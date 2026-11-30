@@ -81,19 +81,17 @@ Java | Python | AI & ML | Cloud Computing | Networking
 
 <!-- GITHUB STATISTICS -->
 <h2 align="center">📊 GitHub Statistics</h2>
+
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=github_dark&hide_border=true">
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=default&hide_border=true">
-
-    <img width="49%"
-      src="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=default"
-      alt="GitHub Statistics"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&count_private=true&hide_border=true&title_color=42A5F5&icon_color=00B0FF&text_color=DCE6F1&bg_color=0D1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&count_private=true&hide_border=true&title_color=1565C0&icon_color=0288D1&text_color=24292F&bg_color=FFFFFF">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&count_private=true&hide_border=true&title_color=1565C0&icon_color=0288D1&text_color=24292F&bg_color=FFFFFF" alt="GitHub Stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukhil-77&layout=compact&hide_border=true&title_color=42A5F5&text_color=DCE6F1&bg_color=0D1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukhil-77&layout=compact&hide_border=true&title_color=1565C0&text_color=24292F&bg_color=FFFFFF">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukhil-77&layout=compact&hide_border=true&title_color=1565C0&text_color=24292F&bg_color=FFFFFF" alt="Top Languages"/>
   </picture>
 </p>
 
@@ -101,7 +99,11 @@ Java | Python | AI & ML | Cloud Computing | Networking
 <h3 align="center">🔥 Contribution Streak</h3>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Mukhil-77&theme=transparent&hide_border=true&background=0D1117&ring=42A5F5&fire=00B0FF&currStreakLabel=42A5F5&sideLabels=DCE6F1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B0BEC5" alt="GitHub Streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Mukhil-77&theme=transparent&hide_border=true&background=0D1117&ring=42A5F5&fire=00B0FF&currStreakLabel=42A5F5&sideLabels=DCE6F1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B0BEC5">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Mukhil-77&theme=transparent&hide_border=true&background=FFFFFF&ring=1565C0&fire=0288D1&currStreakLabel=1565C0&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A">
+    <img width="75%" src="https://streak-stats.demolab.com?user=Mukhil-77&theme=transparent&hide_border=true&background=FFFFFF&ring=1565C0&fire=0288D1&currStreakLabel=1565C0&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" alt="GitHub Streak"/>
+  </picture>
 </p>
 
 <!-- CONTRIBUTION ACTIVITY GRAPH -->
@@ -109,10 +111,14 @@ Java | Python | AI & ML | Cloud Computing | Networking
 
 <p align="center">
   <a href="https://github.com/Mukhil-77">
-    <img
-      width="100%"
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukhil-77&bg_color=0D1117&color=E0E6ED&line=42A5F5&point=00B0FF&area=true&area_color=1565C0&hide_border=true"
-      alt="Mukhil's GitHub Contribution Activity"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukhil-77&bg_color=0D1117&color=E0E6ED&line=42A5F5&point=00B0FF&area=true&area_color=1565C0&hide_border=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukhil-77&bg_color=FFFFFF&color=24292F&line=1565C0&point=0288D1&area=true&area_color=42A5F5&hide_border=true">
+      <img
+        width="100%"
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukhil-77&bg_color=FFFFFF&color=24292F&line=1565C0&point=0288D1&area=true&area_color=42A5F5&hide_border=true"
+        alt="Mukhil's GitHub Contribution Activity"/>
+    </picture>
   </a>
 </p>
 
