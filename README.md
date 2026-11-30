@@ -1,10 +1,9 @@
 <!-- HEADER BANNER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:00B0FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,50:1976D2,100:42A5F5&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:00B0FF&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=40&fontColor=ffffff&fontAlignY=38" alt="Blue Banner"/>
-</picture>
-
+<p align="center">
+  <img src="./assets/header.svg"
+       width="100%"
+       alt="Animated Blue Wave Header"/>
+</p>
 <!-- INTRODUCTION -->
 <h1 align="center">Hey there, I'm Mukhil S 👋</h1>
 
@@ -146,15 +145,8 @@ Java | Python | AI & ML | Cloud Computing | Networking
 
 ---
 
-<!-- FOOTER -->
-<h3 align="center">💙 Thanks for Visiting My Profile!</h3>
-
-<p align="center">
-  <i>Keep Learning. Keep Building. Keep Growing.</i>
+<!-- FOOTER --><p align="center">
+  <img src="./assets/footer.svg"
+       width="100%"
+       alt="Animated Blue Wave Footer"/>
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:00B0FF&height=120&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,50:1976D2,100:42A5F5&height=120&section=footer">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:00B0FF&height=120&section=footer" alt="Blue Footer"/>
-</picture>
