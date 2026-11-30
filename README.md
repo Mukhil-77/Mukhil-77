@@ -81,10 +81,20 @@ Java | Python | AI & ML | Cloud Computing | Networking
 
 <!-- GITHUB STATISTICS -->
 <h2 align="center">📊 GitHub Statistics</h2>
-
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&count_private=true&hide_border=true&title_color=42A5F5&icon_color=00B0FF&text_color=DCE6F1&bg_color=0D1117" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukhil-77&layout=compact&hide_border=true&title_color=42A5F5&text_color=DCE6F1&bg_color=0D1117" alt="Top Languages"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=github_dark&hide_border=true">
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=default&hide_border=true">
+
+    <img width="49%"
+      src="https://github-readme-stats.vercel.app/api?username=Mukhil-77&show_icons=true&theme=default"
+      alt="GitHub Statistics"/>
+  </picture>
 </p>
 
 <!-- STREAK -->
