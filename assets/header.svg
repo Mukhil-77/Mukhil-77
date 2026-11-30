@@ -52,12 +52,4 @@
     Welcome to My Profile
   </text>
 
-  <text x="600" y="112"
-        text-anchor="middle"
-        font-family="Arial"
-        font-size="18"
-        fill="#E3F2FD">
-    MUKHIL S | SOFTWARE DEVELOPER | AI &amp; ML
-  </text>
-
 </svg>
